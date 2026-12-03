@@ -1,16 +1,16 @@
 {
   "source": "https://catalogodatos.justicia.es/csv/Subastas_Judiciales.csv",
-  "updated_at_utc": "2026-12-02T03:48:37.720390+00:00",
-  "total_records": 81645,
-  "records_with_real_estate": 78729,
+  "updated_at_utc": "2026-12-03T08:31:11.005264+00:00",
+  "total_records": 82072,
+  "records_with_real_estate": 79143,
   "statuses": {
-    "Cancelada": 6697,
-    "Celebrándose": 676,
+    "Cancelada": 6737,
+    "Celebrándose": 639,
     "Desierto": 1,
-    "Publicada": 66,
-    "Puja concluida pendiente de finalización": 12787,
-    "Subasta Finalizada": 61350,
-    "Suspendida": 68
+    "Publicada": 207,
+    "Puja concluida pendiente de finalización": 12763,
+    "Subasta Finalizada": 61652,
+    "Suspendida": 73
   },
   "note": "Resumen estadistico. Los estados del CSV no acreditan vigencia actual. No se publican inmuebles sin ubicacion verificada."
 }
